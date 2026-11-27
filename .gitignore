@@ -1,0 +1,11 @@
+# Environment variables (secret keys)
+backend/.env
+
+# Python virtual environment & cache
+backend/venv/
+__pycache__/
+*.pyc
+
+# Node modules & build output
+frontend/node_modules/
+frontend/dist/
